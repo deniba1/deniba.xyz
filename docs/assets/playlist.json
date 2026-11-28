@@ -3,7 +3,7 @@
  "name": "acc good music",
  "owner": "Deni",
  "url": "https://open.spotify.com/playlist/5vhjVUrxrh7W950hW9vi6b",
- "cover": "https://image-cdn-fa.spotifycdn.com/image/ab67706c0000da84590c07a7a94d12fe35ef7508",
+ "cover": "https://image-cdn-ak.spotifycdn.com/image/ab67706c0000da84590c07a7a94d12fe35ef7508",
  "tracks": [
   {
    "id": "5tDbyeaCvxjNCBcupQucGo",
@@ -165,7 +165,9 @@
    "explicit": true,
    "preview": "https://p.scdn.co/mp3-preview/a316a294f810de9ec259d7f1081bf705b20f8d01",
    "cover": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e027e4c273a3e1a94bc720c780d",
-   "youtube": []
+   "youtube": [
+    "6JgmRXT2sQI"
+   ]
   }
  ]
 }
