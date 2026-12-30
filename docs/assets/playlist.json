@@ -123,6 +123,34 @@
    "preview": "https://p.scdn.co/mp3-preview/db17a85b0392afdc3c3fe9bbd109a2df59b20758",
    "cover": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02818cfdd766def8738d8f6883",
    "youtube": []
+  },
+  {
+   "id": "1W1knTXde9VCxeXMTqHjpL",
+   "title": "ФРУКТОВЫЙ 1.0 - Sped Up",
+   "artist": "soit pas jaloux",
+   "duration": 80350,
+   "explicit": false,
+   "preview": "https://p.scdn.co/mp3-preview/d7a8c1639ff0199b6e625c4dd61b28f4fec0440a",
+   "cover": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e020a2caa43337ed3ba2553fe34",
+   "youtube": [
+    "yYOB4M_W89U",
+    "dgNLlm7FP9Y",
+    "neKw16BPrNk"
+   ]
+  },
+  {
+   "id": "2lk7ftt44m1cw5wmcgYhPX",
+   "title": "ФРУКТОВЫЙ 2.0 - Bass Boosted Tiktok Version",
+   "artist": "soit pas jaloux",
+   "duration": 122052,
+   "explicit": true,
+   "preview": "https://p.scdn.co/mp3-preview/9f6100e5241cf17378bc6c815748e0a663ceac0d",
+   "cover": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e028ab0a620dce6dac9334e77eb",
+   "youtube": [
+    "u1htdlX7onY",
+    "wsV_ikxNPUU",
+    "wnzsg3kE6Yg"
+   ]
   }
  ]
 }
